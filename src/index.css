@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media print {
+    @page {
+        margin: 0;
+        size: auto;
+    }
+
+    body {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        background: white;
+    }
+
+    /* Prevent page breaks inside items */
+    li,
+    p,
+    h1,
+    h2,
+    h3 {
+        break-inside: avoid;
+    }
+
+    /* Ensure links are black and no underline for cleaner print */
+    a {
+        color: black !important;
+        text-decoration: none !important;
+    }
+
+    /* Hide scrollbars */
+    ::-webkit-scrollbar {
+        display: none;
+    }
+}
